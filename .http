@@ -1,0 +1,8 @@
+######
+POST  http://localhost:3000/send
+Content-Type: application/json
+
+{
+  "employee": 74,
+  "partie": "APRS"
+}

@@ -11,5 +11,7 @@ To start the development server run:
 ```bash
 bun run dev
 ```
+cd alysia-erp-api
+  bun run src/index.ts
 
 Open http://localhost:3000/ with your browser to see the result.
